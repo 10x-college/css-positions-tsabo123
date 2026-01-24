@@ -1,0 +1,83 @@
+:root {
+  --colors-gray-100: #cdcdcf;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'kumb san' 'sans-serif' ;
+}
+main {
+    background:  #19A1AE;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    background-image:url(./assets/Background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card {
+position: relative;
+}
+figure {
+background-color: aliceblue;
+width: 350px;
+height: 374px;
+border-radius: 20px;
+    
+}
+
+.profile-pic {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+}
+
+figcaption {
+padding-top: 65px;
+}
+.statistic-notes {
+ display: flex;
+justify-content: space-around;
+margin: auto;
+margin-top: 24px;
+}
+.profile {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.town {
+font-family: 'Kumbh Sans';
+font-weight: 400;
+font-size: 14px;
+color: #6B7082;
+
+}
+p {
+font-family: 'Kumbh Sans';
+font-weight: 400;
+font-size: 10px;
+color: #6B7082;
+
+}
+.age {
+font-family: 'Kumbh Sans';
+font-weight: 400;
+font-size: 18px;
+text-align: center;
+color: #6B7082;
+}
+hr {
+    height: 1px;
+    background-color: var(--colors-gray-100, #cdcdcf);
+    margin-top: 24px;
+}
